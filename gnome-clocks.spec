@@ -8,10 +8,10 @@
 Summary:	Clocks applications for GNOME
 Name:		gnome-clocks
 Version:	51.0
-Release:	3
+Release:	4
 License:	GPLv2+
 Group:		Development/Other
-URL:		https://live.gnome.org/Clocks
+URL:		https://apps.gnome.org/Clocks/
 Source0:	https://ftp.gnome.org/pub/GNOME/sources/%{name}/%{url_ver}/%{name}-%{version}.tar.xz
 BuildRequires:	intltool
 BuildRequires:  desktop-file-utils
